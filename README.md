@@ -6,6 +6,10 @@ i make things for the web.
 
 [portfolio](https://sawyer-sch1.vercel.app) · [fund my projects](https://fundrazr.com/62nDBa)
 
+domains i run: 
+[base31.org](https://base31.org) · [ben Launches](https://benlaunches.icu) [Math_class:network](https://mathclass.uk) 
+
+
 ### tech i use
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
