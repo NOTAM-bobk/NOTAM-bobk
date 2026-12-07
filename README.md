@@ -1,22 +1,20 @@
-# hey, i'm sawyer 👋
+<div align="center">
 
-i make things for the web.
+<img src="https://avatars.githubusercontent.com/u/244591696?v=4" width="104" alt="Sawyer's GitHub avatar">
 
-[base31.org](https://base31.org) · [math_games](https://poly2.benlaunches.icu)
+# Sawyer
 
-[portfolio](https://sawyer-sch1.vercel.app) · [fund my projects](https://fundrazr.com/62nDBa)
+**Founder & owner of the [Mathclass Network](https://mathclass.uk)**<br>
+Building useful, fun things for the web.
 
-domains i run: 
-[base31.org](https://base31.org) · [ben Launches](https://benlaunches.icu) [Math_class:network](https://mathclass.uk) 
+### Quick links
 
+[![Games](https://img.shields.io/badge/Games-Play-6C63FF?style=flat-square)](https://games.mathclass.uk)
+[![Movies](https://img.shields.io/badge/Movies-Watch-EA526F?style=flat-square)](https://videos.mathclass.uk)
+[![AI](https://img.shields.io/badge/AI-Explore-4B9B74?style=flat-square)](https://ai-chat-interface-pied.vercel.app)
+[![Chat](https://img.shields.io/badge/Chat-Open-3887C7?style=flat-square)](https://chat-jet-omega.vercel.app)
+[![Proxy](https://img.shields.io/badge/Proxy-Project-555555?style=flat-square)](https://github.com/NOTAM-bobk/testversionFreebuff2API)
 
-### tech i use
+[Portfolio](https://sawyer-sch1.vercel.app) · [base31](https://base31.org)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![FreeBuff](https://img.shields.io/badge/FreeBuff-D1_user-8B5CF6?style=flat-square)
+</div>
